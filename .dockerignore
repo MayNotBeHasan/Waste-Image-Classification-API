@@ -1,0 +1,9 @@
+.git
+.venv
+.cache
+__pycache__
+*.pyc
+*.keras
+*.mp4
+docs
+tests

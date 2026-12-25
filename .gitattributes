@@ -1,0 +1,7 @@
+*.keras binary
+*.tflite binary
+*.png binary
+*.mp4 binary
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf

@@ -1,0 +1,56 @@
+{
+  "source": "https://huggingface.co/datasets/garythung/trashnet/resolve/main/dataset-resized.zip",
+  "sha256": "c060e8abfe5d6de0578ca15be1ed8ad0794a865d333c3473d53d1d9ad6e38b8c",
+  "seed": 42,
+  "image_size": 64,
+  "labels": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic"
+  ],
+  "duplicates_removed": 3,
+  "distribution": {
+    "cardboard": 403,
+    "glass": 501,
+    "metal": 409,
+    "paper": 594,
+    "plastic": 480
+  },
+  "splits": {
+    "train": {
+      "size": 1670,
+      "distribution": {
+        "cardboard": 282,
+        "glass": 350,
+        "metal": 286,
+        "paper": 416,
+        "plastic": 336
+      },
+      "digest": "3217eb673177c3e04d028ed15e5669d736903d4afbaff02b2b9039a954435070"
+    },
+    "validation": {
+      "size": 358,
+      "distribution": {
+        "cardboard": 61,
+        "glass": 75,
+        "metal": 61,
+        "paper": 89,
+        "plastic": 72
+      },
+      "digest": "983b9ce28a157b9e99d5c674696dae81bfac1ff5da61314d7cfa6674ddf4c880"
+    },
+    "test": {
+      "size": 359,
+      "distribution": {
+        "cardboard": 60,
+        "glass": 76,
+        "metal": 62,
+        "paper": 89,
+        "plastic": 72
+      },
+      "digest": "8a70a978c9c79137da04d8cc42a7f10d987bfc3506863e10255ad16c307f7eac"
+    }
+  }
+}

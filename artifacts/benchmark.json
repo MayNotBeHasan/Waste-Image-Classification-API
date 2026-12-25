@@ -1,0 +1,21 @@
+{
+  "keras": {
+    "median_ms": 297.0665,
+    "p95_ms": 339.62689,
+    "runs": 100,
+    "warmup": 10
+  },
+  "tflite": {
+    "median_ms": 0.8117,
+    "p95_ms": 1.6393349999999993,
+    "runs": 100,
+    "warmup": 10
+  },
+  "keras_test_accuracy": 0.7576601671309192,
+  "tflite_test_accuracy": 0.7576601671309192,
+  "max_probability_difference": 1.8358230590820312e-05,
+  "keras_bytes": 11657379,
+  "tflite_bytes": 9555644,
+  "tflite_threads": 1,
+  "batch_size": 1
+}
